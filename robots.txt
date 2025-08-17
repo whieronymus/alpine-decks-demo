@@ -1,0 +1,3 @@
+# Remove or change to allow when the site is approved to go live.
+User-agent: *
+Disallow: /

@@ -1,0 +1,21 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Logs & env
+*.log
+.env
+.env.*
+
+# If you later add tooling, these will matter:
+node_modules/
+dist/
+build/
+.cache/
+.sass-cache/
+.jekyll-cache/
+_site/
